@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "category": "Electrical",
+    "priority": "High",
+    "complaint": "Motor wiring is damaged",
+    "method": "llm"
+  },
+  {
+    "id": 2,
+    "category": "Mechanical",
+    "priority": "Medium",
+    "complaint": "Conveyor belt is making noise",
+    "method": "llm"
+  },
+  {
+    "id": 3,
+    "category": "Sensor",
+    "priority": "Medium",
+    "complaint": "Temperature sensor is not responding",
+    "method": "llm"
+  },
+  {
+    "id": 4,
+    "category": "Mechanical",
+    "priority": "High",
+    "complaint": "Machine has stopped due to overheating",
+    "method": "llm"
+  },
+  {
+    "id": 5,
+    "category": "Unknown",
+    "priority": "Low",
+    "complaint": "Minor paint damage on the guard panel",
+    "method": "llm"
+  },
+  {
+    "id": 6,
+    "category": "Unknown",
+    "priority": "Low",
+    "complaint": "Something is wrong with the machine",
+    "method": "llm"
+  }
+]

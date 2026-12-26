@@ -1,0 +1,7 @@
+Motor wiring is damaged
+Conveyor belt is making noise
+Temperature sensor is not responding
+Machine has stopped due to overheating
+Minor paint damage on the guard panel
+Something is wrong with the machine
+ok
