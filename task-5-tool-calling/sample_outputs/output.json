@@ -1,0 +1,68 @@
+[
+  {
+    "query": "Calculate downtime cost for 5 hours at 2000 per hour",
+    "decision": [
+      "calculate_downtime"
+    ],
+    "tool_results": [
+      {
+        "tool_name": "calculate_downtime",
+        "status": "success",
+        "result": {
+          "total_cost": 10000.0
+        }
+      }
+    ],
+    "response": "The total downtime cost for 5 hours at $2,000 per hour is **$10,000**."
+  },
+  {
+    "query": "Estimate repair cost with 5000 for parts and 3000 for labour",
+    "decision": [
+      "estimate_repair_cost"
+    ],
+    "tool_results": [
+      {
+        "tool_name": "estimate_repair_cost",
+        "status": "success",
+        "result": {
+          "total_cost": 8000.0
+        }
+      }
+    ],
+    "response": "The estimated total repair cost is **$8,000**."
+  },
+  {
+    "query": "Summarize this report: Pump 3 was inspected on Monday. The seal had a leak. The floor was cleaned. We recommend we replace the seal this week.",
+    "decision": [
+      "generate_summary"
+    ],
+    "tool_results": [
+      {
+        "tool_name": "generate_summary",
+        "status": "success",
+        "result": {
+          "summary": "Pump 3 was inspected on Monday. The seal had a leak. We recommend we replace the seal this week."
+        }
+      }
+    ],
+    "response": "Pump 3 was inspected on Monday, revealing a leaking seal. The floor was cleaned, and the recommendation is to replace the seal this week."
+  },
+  {
+    "query": "Calculate the downtime cost for 8 hours",
+    "decision": "no_tool",
+    "tool_results": [],
+    "response": "I can calculate the downtime cost for you, but I need to know the cost per hour. Could you please provide the cost per hour?"
+  },
+  {
+    "query": "Calculate downtime cost for -2 hours at 1500 per hour",
+    "decision": "no_tool",
+    "tool_results": [],
+    "response": "I\u2019m sorry, but the number of downtime hours can\u2019t be negative. Could you please provide a non\u2011negative number of hours for the calculation?"
+  },
+  {
+    "query": "Who invented the telephone?",
+    "decision": "no_tool",
+    "tool_results": [],
+    "response": "I\u2019m sorry, but I only handle maintenance\u2011related calculations and report summaries. If you need help with equipment downtime costs, repair cost estimates, or summarizing a maintenance report, just let me know!"
+  }
+]

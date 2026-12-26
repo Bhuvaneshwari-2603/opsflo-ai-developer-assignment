@@ -1,0 +1,6 @@
+Calculate downtime cost for 5 hours at 2000 per hour
+Estimate repair cost with 5000 for parts and 3000 for labour
+Summarize this report: Pump 3 was inspected on Monday. The seal had a leak. The floor was cleaned. We recommend we replace the seal this week.
+Calculate the downtime cost for 8 hours
+Calculate downtime cost for -2 hours at 1500 per hour
+Who invented the telephone?
